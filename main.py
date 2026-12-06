@@ -15,9 +15,15 @@ LINE = (
 )
 
 
+def validate_line(text: str) -> str:
+    assert text == text.strip(), "entry has leading/trailing whitespace"
+    assert 1 <= len(text) <= 280, f"line is {len(text)} chars"
+    assert "\n" not in text, "must be a single line"
+    return text
+
+
 def main() -> None:
-    assert 1 <= len(LINE) <= 280, f"line is {len(LINE)} chars"
-    assert "\n" not in LINE, "must be a single line"
+    validate_line(LINE)
     out = os.environ.get("MAKEFUN_OUTPUT", "/output/entry.txt")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
