@@ -1,0 +1,7 @@
+Task (from coordinator, 2026-12-06): build a free make.fun entry for
+u-rainaaprilia-indonesia-in-one-line-13ce195d ("Indonesia in One Line",
+deadline 2026-12-08 00:00 CST). Write one original line, at most 280
+characters, promoting Indonesia to the world through its beaches, mountains,
+food, culture or people, making a first-time reader want to book a ticket.
+Program writes the line to /output/entry.txt. Do not bundle or submit; build,
+grade locally, push to a public GitHub repo named makefun-<slug>, and report.
